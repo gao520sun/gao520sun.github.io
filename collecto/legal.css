@@ -164,6 +164,9 @@ a:hover { color: #4652bd; }
   padding-left: 12px;
 }
 
+/* print button is not offered in the UI */
+.nav .no-print { display: none; }
+
 /* ---------- layout ---------- */
 
 .wrap {
