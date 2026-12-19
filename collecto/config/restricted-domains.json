@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-12-19T00:00:00Z",
+  "defaultAction": "allow",
+  "ttlHours": 12,
+  "contactEmail": "406243283@qq.com",
+  "rules": []
+}
